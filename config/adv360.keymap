@@ -7,6 +7,13 @@
 #include <dt-bindings/zmk/pointing.h>
 
 #define ___ &trans
+
+/* definitions for mouse layer */
+#define U_WH_D ___
+#define U_WH_U ___
+#define U_BTN1 &mkp LCLK
+#define U_BTN2 &mkp RCLK
+
 #define BASE 0
 #define SYM 1
 #define KP 2
