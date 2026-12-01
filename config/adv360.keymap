@@ -68,8 +68,8 @@
       lhm: left_homerow_mods {
           compatible = "zmk,behavior-hold-tap";
           #binding-cells = <2>;
-          flavor = "tap-preferred";
-          tapping-term-ms = <200>;
+          flavor = "balanced";
+          tapping-term-ms = <280>;
           quick-tap-ms = <175>;           // repeat on tap-into-hold
           require-prior-idle-ms = <150>;  // was global-quick-tap-ms
           hold-trigger-key-positions = <RIGHT_KEYS THUMB_KEYS>;
@@ -80,8 +80,8 @@
       rhm: right_homerow_mods {
           compatible = "zmk,behavior-hold-tap";
           #binding-cells = <2>;
-          flavor = "tap-preferred";
-          tapping-term-ms = <200>;
+          flavor = "balanced";
+          tapping-term-ms = <280>;
           quick-tap-ms = <175>;
           require-prior-idle-ms = <150>;
           hold-trigger-key-positions = <LEFT_KEYS THUMB_KEYS>;
