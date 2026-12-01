@@ -9,7 +9,7 @@ SELINUX1 := :z
 SELINUX2 := ,z
 endif
 
-.PHONY: all left clean_firmware clean_image clean
+.PHONY: all left clean_firmware clean_image clean diagram
 
 all:
 	$(shell bin/get_version_local.sh clique >> /dev/null)
@@ -42,3 +42,11 @@ clean_image:
 	$(DOCKER) image rm zmk docker.io/zmkfirmware/zmk-build-arm:stable
 
 clean: clean_firmware clean_image
+
+# Keymap diagram (assets/keymap.svg) via keymap-drawer; needs uv
+KEYMAP_DRAWER := uvx -q -p 3.12 --from keymap-drawer keymap -c keymap_drawer.config.yaml
+
+diagram:
+	$(KEYMAP_DRAWER) parse -z config/adv360.keymap > assets/keymap.yaml
+	$(KEYMAP_DRAWER) draw assets/keymap.yaml > assets/keymap.svg
+	rm assets/keymap.yaml
