@@ -91,6 +91,7 @@ parse_config:
     "&bl BL_INC": "Light +"
     "&bl BL_DEC": "Light −"
     "&bt BT_CLR": "BT clear"
+    "&lockout": {t: "Lockout", h: "use X"}
     "&mkp MB1": "L click"
     "&mkp MB2": "R click"
     "&mkp MB3": "M click"
