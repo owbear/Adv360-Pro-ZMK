@@ -93,8 +93,6 @@ Follow the programming instruction on page 8 of the [Quick Start Guide](https://
 
 ### Upgrading from V2 to V3
 
-If you encounter a git conflict when updating your repository to V3.0 please follow the instructions on how to resolve it [here](UPGRADE.md).
-
 Updating from V2.0 based firmwares to V3.0 based firmwares can be a rather complex process. There are reset files for every major firmware revision as well as documentation on the update process available [here](https://kinesis-ergo.com/support/kb360pro/#firmware-updates).
 
 ## Versioning
